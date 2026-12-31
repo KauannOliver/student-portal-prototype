@@ -2,7 +2,6 @@
 
 A responsive student-portal interface prototype with dashboard, course, calendar, document, finance, grade, and profile screens.
 
-
 ## Stack
 
 Next.js, React, TypeScript, Tailwind CSS, and client-side local storage.
@@ -14,7 +13,6 @@ Requires Node.js and pnpm. Run `pnpm install`, then `pnpm dev`; open the local U
 ## Technical note
 
 The current authentication state is browser-local and is not backed by a server identity provider or database. Do not enter real student or financial information.
-
 
 ## Snapshot review
 

@@ -1,8 +1,8 @@
-// middleware.ts — NO-OP para autenticação via localStorage
+// middleware.ts — pass-through for client-side localStorage authentication
 import { NextResponse } from "next/server"
 
-// Não faça nenhuma checagem de autenticação aqui.
-// Toda a proteção fica no cliente (AuthProvider).
+// This middleware does not perform authentication checks.
+// AuthProvider handles client-side access to the prototype.
 export function middleware() {
   return NextResponse.next()
 }
